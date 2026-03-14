@@ -1,0 +1,84 @@
+/* Reset body and center content */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Card container */
+.card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input, select, and button styles */
+input, select {
+  padding: 12px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #1e4bb8;
+}
+
+button.btn2 {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #111;
+}
+
+button.btn2:hover {
+  background-color: #f4f4f4;
+}
+
+/* Row spacing */
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Message */
+#msg {
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  .card {
+    padding: 20px 15px;
+  }
+  input, select, button {
+    font-size: 13px;
+  }
+}

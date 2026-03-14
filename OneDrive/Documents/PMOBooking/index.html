@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Facility Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <form action="https://script.google.com/macros/s/AKfycbwawklil1uvqjk9fXtR9TRBh5PDT8L0B1glKPyTyd4XTzk1zSkGkVDZ6TTfbctfZRgW/exec" method="post">
+      <h3>Facility Booking</h3>
+      <input id="fullname" placeholder="Full Name">
+      <input id="email" placeholder="Email">
+      <input id="number" placeholder="Number">
+      <input id="block" placeholder="Block">
+      <input id="lot" placeholder="Lot">
+      <select id="amenities">
+        <option value="">Select Amenity</option>
+        <option value="Pool">Pool</option>
+        <option value="Court">Court</option>
+        <option value="Function Hall">Function Hall</option>
+      </select>
+      <input id="bookingDate" type="date">
+      <input id="bookingTime" type="time">
+      <input id="durationHours" type="number" placeholder="Duration (hours)" min="1">
+
+      <button id="submitBtn">Submit</button>
+      <button id="cancelBtn">Cancel</button>
+
+      <div id="msg"></div>
+    </form>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
